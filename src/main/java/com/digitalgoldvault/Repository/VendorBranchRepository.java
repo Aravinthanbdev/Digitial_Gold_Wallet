@@ -1,4 +1,4 @@
-package com.digitalgoldvault.repository;
+package com.digitalgoldvault.Repository;
 
 public class VendorBranchRepository {
 }

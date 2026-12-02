@@ -1,4 +1,4 @@
-package com.digitalgoldvault.controller;
+package com.digitalgoldvault.Controller;
 
 public class VendorBranchController {
 }

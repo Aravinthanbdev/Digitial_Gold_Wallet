@@ -1,4 +1,4 @@
-package com.digitalgoldvault.dto;
+package com.digitalgoldvault.DTO;
 
 public class VendorBranchResponse {
 }

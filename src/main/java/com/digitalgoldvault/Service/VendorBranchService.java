@@ -1,4 +1,4 @@
-package com.digitalgoldvault.service;
+package com.digitalgoldvault.Service;
 
 public class VendorBranchService {
 }
