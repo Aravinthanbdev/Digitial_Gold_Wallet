@@ -1,6 +1,9 @@
 package com.digitalgoldvault.Entity;
 
 
+import com.digitalgoldvault.Entity.Enum.PaymentMethod;
+import com.digitalgoldvault.Entity.Enum.PaymentStatus;
+import com.digitalgoldvault.Entity.Enum.TransactionType;
 import jakarta.persistence.*;
 import lombok.*;
 import java.math.BigDecimal;
@@ -21,16 +24,15 @@ public class Payments {
     private User user;
     @Column(name = "amount", precision = 18, scale = 2, nullable = false)
     private BigDecimal amount;
-    @Column(name = "payment_method",
-            columnDefinition = "ENUM('Credit Card','Debit Card','Google Pay'," +
-                    "'Amazon Pay','PhonePe','Paytm','Bank Transfer')")
-    private String paymentMethod;
-    @Column(name = "transaction_type",
-            columnDefinition = "ENUM('Credited to wallet','Debited from wallet')")
-    private String transactionType;
-    @Column(name = "payment_status",
-            columnDefinition = "ENUM('Success','Failed')")
-    private String paymentStatus;
+    @Enumerated(EnumType.STRING)
+    @Column(name = "payment_method")
+    private PaymentMethod paymentMethod;
+    @Enumerated(EnumType.STRING)
+    @Column(name = "transaction_type")
+    private TransactionType transactionType;
+    @Enumerated(EnumType.STRING)
+    @Column(name = "payment_status")
+    private PaymentStatus paymentStatus;
     @Column(name = "created_at", insertable = false, updatable = false)
     private LocalDateTime createdAt;
 }
