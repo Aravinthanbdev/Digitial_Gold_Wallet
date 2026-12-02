@@ -1,4 +1,4 @@
 package com.digitalgoldvault.controller;
 
-public class BranchController {
+public class VendorBranchController {
 }
