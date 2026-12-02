@@ -1,4 +1,9 @@
 package com.digitalgoldvault.Repository;
 
-public class UserRepository {
+import com.digitalgoldvault.Entity.User;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface UserRepository extends JpaRepository<User, Long> {
+
+    boolean existsByEmail(String email);
 }
